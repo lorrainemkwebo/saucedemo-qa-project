@@ -34,10 +34,12 @@ npx playwright show-report
 - `docs/test-plan.md`: what I tested, what I didn't, and how
 - `docs/test-cases.md`: step-by-step test cases with expected and actual results
 - `docs/bug-reports.md`: bugs I found, with steps to reproduce
-- `tests/`: automated tests (coming soon)
+- `tests/`: automated tests
 
 ## Key findings
 - The postal code field accepts letters and symbols (see Bug Report 001)
+- Checkout is allowed with an empty cart (see Bug Report 002)
+- Cancel on the checkout overview logs the user out (see Bug Report 003)
 
 
 ## Tools
