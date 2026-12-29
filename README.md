@@ -49,4 +49,5 @@ npx playwright show-report
 
 ## Author
 Lorraine Mkwebo, Software Engineering student at WeThinkCode_
-Linkedin: https://www.linkedin.com/in/lorraine-mkwebo-38ab0b259/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BS0NMlk2QSgqPtAmuIH3Jjw%3D%3D
+
+LinkedIn: https://www.linkedin.com/in/lorraine-mkwebo-38ab0b259/
